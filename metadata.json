@@ -1,0 +1,6 @@
+{
+  "name": "Little Lemon Table Booking",
+  "description": "A user-friendly table booking application for the Little Lemon restaurant, allowing customers to easily reserve a table for their dining experience. The app uses AI to check table availability and generate menu suggestions.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
